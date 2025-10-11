@@ -10,7 +10,7 @@ export const isAuthenticated = async () => {
 
     if (!token) return false;
 
-    const response = await axios.get("http://localhost:3000/auth/protected", {
+    const response = await axios.get("https://multimind-ai.onrender.com/auth/protected", {
       headers: {
         Authorization: `Bearer ${token}`, // send token
       },
