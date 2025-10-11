@@ -27,7 +27,7 @@ const ResumeReviewer = () => {
       formData.append("file", selectedFile);
 
       const response = await axios.post(
-        "http://localhost:3000/ai/resume-reviewer",
+        "https://multimind-ai.onrender.com/ai/resume-reviewer",
         formData,
         {
           headers: { "Content-Type": "multipart/form-data" },
