@@ -24,7 +24,7 @@ const ImageGenerator = () => {
     if (!prompt) return alert("Please enter a prompt");
     setLoading(true);
     try {
-      const res = await axios.post("http://localhost:3000/ai/image-generator", {
+      const res = await axios.post("https://multimind-ai.onrender.com/ai/image-generator", {
         prompt,
         style,
       });
