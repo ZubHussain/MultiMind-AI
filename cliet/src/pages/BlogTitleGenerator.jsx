@@ -21,7 +21,7 @@ const BlogTitleGenerator = () => {
     setTitle("");
 
     try {
-      const response = await axios.post("http://localhost:3000/ai/title-generator", {
+      const response = await axios.post("https://multimind-ai.onrender.com/ai/title-generator", {
         prompt: topic,
         category,
       });
