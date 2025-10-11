@@ -26,7 +26,7 @@ const BackgroundRemoval = () => {
 
     try {
       const { data } = await axios.post(
-        "http://localhost:3000/ai/background-removal",
+        "https://multimind-ai.onrender.com/ai/background-removal",
         formData,
         { headers: { "Content-Type": "multipart/form-data" } }
       );
