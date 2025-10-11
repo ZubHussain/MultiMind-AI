@@ -13,7 +13,7 @@ const CodeReviewer = () => {
   const handleAsk = async () => {
     try {
       setLoading(true);
-      const result = await axios.post("http://localhost:3000/ai/code-reviewer", { code });
+      const result = await axios.post("https://multimind-ai.onrender.com/ai/code-reviewer", { code });
       setResponse(result.data?.response || result.data || "No response received.");
     } catch (error) {
       console.error(error);
