@@ -26,7 +26,7 @@ const ArticleWriter = () => {
     setArticle("");
 
     try {
-      const response = await axios.post("http://localhost:3000/ai/article-writer",
+      const response = await axios.post("https://multimind-ai.onrender.com/ai/article-writer",
          {
         prompt: topic,
         wordCount: lengthToWords[length],
