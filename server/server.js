@@ -11,7 +11,10 @@ const app = express();
 
 
 app.use(cors({
-  origin: "http://localhost:5173",   
+  origin: [
+  "http://localhost:5173",
+  "https://multimind-ai-1-frontend.onrender.com"
+  ],
   credentials: true,               
 }));
 app.use(express.json()); 
