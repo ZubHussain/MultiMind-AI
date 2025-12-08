@@ -1,0 +1,9 @@
+
+> cliet@0.0.0 dev
+> vite --host
+
+
+  VITE v7.1.4  ready in 563 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://172.31.39.100:5173/
